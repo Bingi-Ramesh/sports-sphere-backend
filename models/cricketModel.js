@@ -35,6 +35,10 @@ const cricketSchema = new mongoose.Schema({
     type: String,
     required: true
   },
+  status:{
+    type:String,
+    default:"Upcoming"
+  },
 
   // Updated team1Score structure
   team1Score: {
